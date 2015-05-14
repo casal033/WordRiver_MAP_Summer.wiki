@@ -18,9 +18,9 @@ Welcome to the WordRiver_MAP_Summer wiki!
 * Using url for storing json file
   * Javascript reading from url
     * 
-  * Swift reading from url
-    * http://www.raywenderlich.com/82706/working-with-json-in-swift-tutorial
   * Javascript writing to url
     * http://stackoverflow.com/questions/5418536/create-and-go-to-url-with-javascript
+  * Swift reading from url
+    * http://www.raywenderlich.com/82706/working-with-json-in-swift-tutorial
   * Swift writing to url
     * http://www.brianjcoleman.com/tutorial-post-to-web-server-api-in-swift-using-nsurlconnection/
