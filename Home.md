@@ -9,3 +9,5 @@ Welcome to the WordRiver_MAP_Summer wiki!
   * https://thiscouldbebetter.wordpress.com/2012/12/18/loading-editing-and-saving-a-text-file-in-html5-using-javascrip/
 * Reading JSON from url
   * http://www.raywenderlich.com/82706/working-with-json-in-swift-tutorial
+* Create url to save json file
+  * http://stackoverflow.com/questions/5418536/create-and-go-to-url-with-javascript
