@@ -10,9 +10,10 @@ Welcome to the WordRiver_MAP_Summer wiki!
     * http://www.copterlabs.com/blog/json-what-it-is-how-it-works-how-to-use-it/
   * Javascript writing to text file
     * https://thiscouldbebetter.wordpress.com/2012/12/18/loading-editing-and-saving-a-text-file-in-html5-using-javascrip/
-  * Swift writing to file
   * Javascript reading from file
-  * Swift reading from file
+  * Swift reading/writing from/to file
+    * http://stackoverflow.com/questions/25275882/how-can-i-read-from-and-write-to-files-using-swift-on-a-mac
+    * http://stackoverflow.com/questions/24097826/read-and-write-data-from-text-file
 
 * Using url for storing json file
   * Javascript reading from url
