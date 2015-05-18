@@ -3,6 +3,8 @@ Welcome to the WordRiver_MAP_Summer wiki!
 #Stories
 
 #Notes with Links
+* Nice Swift tutorial with comparison to js
+   * http://reefpoints.dockyard.com/2014/06/15/swift-and-javascript.html
 * JSON.stringify()
   * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify
 * Using local computer for storing json file
