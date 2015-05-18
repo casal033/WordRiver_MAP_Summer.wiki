@@ -17,6 +17,8 @@ Welcome to the WordRiver_MAP_Summer wiki!
     * http://stackoverflow.com/questions/24097826/read-and-write-data-from-text-file
 
 * Using url for storing json file
+  * Both using CORS
+    * http://www.html5rocks.com/en/tutorials/cors/
   * Javascript reading from url
     * http://stackoverflow.com/questions/2499567/how-to-make-a-json-call-to-a-url/2499647#2499647
     * http://stackoverflow.com/questions/12460378/how-to-get-json-from-url
