@@ -18,7 +18,9 @@ Welcome to the WordRiver_MAP_Summer wiki!
 
 * Using url for storing json file
   * Both using CORS
+    * Makes for simple information passing between two websites/urls.
     * http://www.html5rocks.com/en/tutorials/cors/
+    * https://swiftstack.com/blog/2013/04/02/using-cors-with-swift/
   * Javascript reading from url
     * http://stackoverflow.com/questions/2499567/how-to-make-a-json-call-to-a-url/2499647#2499647
     * http://stackoverflow.com/questions/12460378/how-to-get-json-from-url
