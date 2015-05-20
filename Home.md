@@ -2,6 +2,9 @@ Welcome to the WordRiver_MAP_Summer wiki!
 
 #Stories
 
+yo angular-fullstack:route
+
+
 #Notes with Links
 * Nice Swift tutorial with comparison to js
    * http://reefpoints.dockyard.com/2014/06/15/swift-and-javascript.html
