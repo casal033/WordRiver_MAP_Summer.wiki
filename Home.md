@@ -2,6 +2,8 @@ Welcome to the WordRiver_MAP_Summer wiki!
 
 #Stories
 
+
+When generating new routes https://github.com/DaftMonk/generator-angular-fullstack#endpoint
 yo angular-fullstack:route
 
 
