@@ -1,13 +1,15 @@
 Welcome to the WordRiver_MAP_Summer wiki!
 
-#Stories
+#Notes on WordRiver
 
+* When generating new routes (essentially pages):
+  * Terminal Command: yo angular-fullstack:*routeName*
+  * (no *)
+  * Source: https://github.com/DaftMonk/generator-angular-fullstack#endpoint
+  * (Lots of good tools here ^^^)
 
-When generating new routes https://github.com/DaftMonk/generator-angular-fullstack#endpoint
-yo angular-fullstack:route
-
-For html layout reference
-http://getbootstrap.com/css/
+* For html class/css layout reference:
+  * http://getbootstrap.com/css/
 
 #Notes with Links
 * Nice Swift tutorial with comparison to js
