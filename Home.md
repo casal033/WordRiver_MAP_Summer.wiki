@@ -1,6 +1,6 @@
 Welcome to the WordRiver_MAP_Summer wiki!
 
-#Notes on WordRiver
+#General Notes on WordRiver (Updated 8/14)
 
 * When generating new routes (essentially pages):
   * Terminal Command: yo angular-fullstack:*routeName*
@@ -11,7 +11,7 @@ Welcome to the WordRiver_MAP_Summer wiki!
 * For html class/css layout reference:
   * http://getbootstrap.com/css/
 
-#Notes with Links
+#Notes About WordRiver - StoryBuilder Possible Communication Options with Links (Needs To Be Updated)
 * Nice Swift tutorial with comparison to js
    * http://reefpoints.dockyard.com/2014/06/15/swift-and-javascript.html
 * JSON.stringify()
