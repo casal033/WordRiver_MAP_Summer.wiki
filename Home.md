@@ -22,7 +22,8 @@ Welcome to the WordRiver_MAP_Summer wiki!
   * http://stackoverflow.com/questions/2499567/how-to-make-a-json-call-to-a-url/2499647#2499647
   * http://stackoverflow.com/questions/12460378/how-to-get-json-from-url 
 * JavaScript creating, then writing to a url **<- Haven't used yet**
-  * http://stackoverflow.com/questions/5418536/create-and-go-to-url-with-javascript * Swift reading from url
+  * http://stackoverflow.com/questions/5418536/create-and-go-to-url-with-javascript 
+* Swift reading from url
   * We used SwiftyJSON to parse the WordRiver JOSN apis from the hosting site
   * http://www.raywenderlich.com/82706/working-with-json-in-swift-tutorial 
 * Swift posting to url **<- Haven't used yet**
